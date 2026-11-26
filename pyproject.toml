@@ -1,0 +1,15 @@
+[project]
+name = "accounting"
+version = "0.1.0"
+description = "A minimal double-entry accounting system with an interactive shell"
+requires-python = ">=3.10"
+
+[project.scripts]
+accounting = "accounting.shell:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["accounting"]
